@@ -1,0 +1,7 @@
+fonttools>=4.60
+imageio-ffmpeg>=0.6
+numpy>=2.0
+pillow>=11
+playwright>=1.50
+skia-pathops>=0.8
+uharfbuzz>=0.50
