@@ -54,12 +54,16 @@ parcel = box("parcel", (1.2, 0.8, 0.5), principled("card", "#B98D5E", Roughness=
 bake(parcel, frames, lambda t: {"location": (0, 0, mix(2.5, 0.25, out_back(span(t, 0.2, 0.9))))})
 
 look_camera(frames, lambda t: ((mix(-3, -2, smooth(span(t, 0, end))), -4, 1.6), (0, 0, 0.4), 50, 0), fstop=2.8)
-light("AREA", (2, -1, 3), (0, 0, 0), 250, "#FFE8C8", size=1.2)
+light("SUN", (-2, -1, 4), (0, 0, 0), 3, angle=2)
 world("#9DB4C8", 0.3)
 render_shot("opening", args, view="AgX")
 ```
 
 This shows how a script is put together. Don't copy its look.
+
+If several shots share a set, put it in another file in `shots/`, such as `shots/shared_set.py`, and import it.
+When that file changes, every shot counts as changed. To join two shots smoothly, match the camera, objects and
+light at the cut. Then compare the last frame of one with the first frame of the next.
 
 - **Timing:** `span(t, a, b)` goes from 0 to 1 between two times. Pass it to `smooth`, `in_cubic`, `out_cubic`,
   `in_out`, `out_expo` or `out_back`, then use `mix(a, b, k)`. `ring_out` is a fading wobble for impacts.

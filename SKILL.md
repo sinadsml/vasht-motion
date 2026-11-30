@@ -52,20 +52,26 @@ skill.
    couldn't belong to another one.
 4. Recommend one concept and explain it in a few lines. If the person asked you to choose, carry on. Otherwise, wait
    for an answer.
+5. Compare the chosen concept with every past film. **At least five of the eight design choices must be new against
+   each one.** `references/design.md` explains what counts as new. If there aren't enough, change the concept, not just
+   the colours.
+6. Write the beats, with picture, title and sound together. They give you the shot names and lengths.
 
-Start the film folder in the person's project, not in this skill:
+### 2. Start the film
+
+Create the folder in the person's project, not in this skill:
 
 ```
 python SKILL_DIR/scripts/new_film.py FILM --name my-film --size 1080x1920 --shots opening:90,turn:75
 ```
 
-Add `--logo` only if the person wants the 3D logo ending. Tell them it is optional. It is the one ready-made shot here,
-so don't use it in every film.
+Copy the concept, comparison and beats into `brief.md`.
 
-Fill in `brief.md`. **At least five of the eight design choices must differ from every past film.** If they don't,
-change the concept, not just the colours. Then write the beats, with picture, title and sound together.
+`--logo` adds a 3D logo ending, the one ready-made shot here. It's optional and uses the logo and colours in
+`brand.json`. Don't use it if a past film already ends this way, unless the person asks for it. Check that the logo
+and colours belong to this film.
 
-### 2. Build the shots
+### 3. Build the shots
 
 Write one script per shot in `shots/`. Each one builds its whole scene, so any shot can be rendered on its own. After
 every change, look at stills:
@@ -83,12 +89,13 @@ Open the contact sheet and judge it like an art director:
 
 Expect two or three rounds. Check the brightest frame for glare and the fastest one for blur.
 
-### 3. Titles and sound
+### 4. Titles and sound
 
-Write the titles in `titles/index.html` and the score in `titles/score.py`. Take shot times from `timeline.json` in
-both, so they still match when a shot changes length. Ask before spending voice credits.
+Write overlay titles in `titles/index.html`, and music and effects in `titles/score.py`. Take shot times from
+`timeline.json` in both, so they still match when a shot changes length. If the film has no overlay titles, leave the
+page as it is. Ask before spending voice credits.
 
-### 4. Preview, then wait for a yes
+### 5. Preview, then wait for a yes
 
 ```
 python SKILL_DIR/scripts/render.py FILM --preview
@@ -102,7 +109,7 @@ Use the preview filename that `edit.py` prints. Look at the sheet and fix what y
 what to change. **Don't start the final render until the person approves the preview.** You can't hear the mix, so say
 that and ask them to listen with headphones. Write their feedback in `brief.md`.
 
-### 5. Final render
+### 6. Final render
 
 Time it before you promise a delivery time:
 
@@ -116,7 +123,7 @@ Run the second command in the background. If it stops, run it again and it conti
 If a shot changed after its final frames were rendered, the script stops. Use `--fresh` to render the shot again. Use
 `--keep` only if the change can't affect the picture.
 
-### 6. Check and deliver
+### 7. Check and deliver
 
 ```
 python SKILL_DIR/scripts/check.py glitch FILM
@@ -126,7 +133,8 @@ python SKILL_DIR/scripts/check.py video FILM/out/NAME.mp4 --film FILM
 
 Use the filename that `edit.py` prints. Look at every frame the glitch check marks, and make a sheet of the finished
 video to look at the cuts. Give the person the video, plus the `-light` copy if there is one. Tell them its length,
-size and frame rate, and anything you couldn't check. Then add the film to `films.md`.
+size and frame rate, and anything you couldn't check. Then add the film to `films.md`. Be specific enough for the
+next comparison, and include the typeface, tempo, key, pace and ending.
 
 Posting or sending the film is a separate step, so ask first.
 

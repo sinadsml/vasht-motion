@@ -8,10 +8,12 @@ docstring shows the basic script.
 
 - Let the subject suggest the instruments and rhythm. A workshop can make its own percussion, and a quiet product may
   only need one instrument.
-- Set the tempo early. One beat lasts `60 / BPM` seconds, so set shot lengths and hits to fit the beats.
+- Music is optional. If it has a beat, choose the tempo early. One beat lasts `60 / BPM` seconds, so set shot
+  lengths to fit.
 - Use `start["shot"]` for times, so the music moves with the picture.
 - Build the arrangement in stages, and leave something out for later.
-- Use `silence_before()` for near silence before the biggest hit.
+- Make the main moment stand out in a way that suits this film, such as a key change, a new instrument or less
+  sound. `silence_before()` is one option, so don't use it every time.
 - Pan small parts left and right, and keep bass and drums in the middle.
 
 | Need | Functions |

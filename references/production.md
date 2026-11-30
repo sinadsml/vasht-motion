@@ -21,8 +21,8 @@ Blender's messages are in `logs/<shot>.log`.
 
 ## When something changes
 
-Each folder of frames records the shot script, toolkit, size, frame rate and shot length that made it. If any of them
-changes, old preview frames move to `preview/_old`. Final frames take longer to make, so the script stops and asks for
+Each folder of frames records the shot script, shared files in `shots/`, toolkit, size, frame rate and shot length
+that made it. If any of them changes, old preview frames move to `preview/_old`. Final frames take longer to make, so the script stops and asks for
 `--fresh` or `--keep`. Image, SVG and screen changes aren't detected, so use `--fresh` for the shots that use them.
 
 Old frames and exports aren't deleted. Ask before you remove any of them, even to free up space.

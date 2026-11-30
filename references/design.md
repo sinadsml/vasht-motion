@@ -16,15 +16,25 @@ Answer these before thinking about style:
 Each concept needs a **world**, a **hero moment** and a **reason for the camera to move**. Say it in one sentence.
 If the sentence still works with another subject, the concept is too general.
 
+If it would also suit a direct competitor, add something only this product, place or person has.
+
 Weak: "The app floats in a dark studio while the camera orbits it." That works for any app.
 
-Better, for a bakery's ordering app: "One loaf's morning, from dark dough to a lit shelf. Each order comes out of the
-oven slot as a paper ticket, and the camera only moves when the oven door opens."
+These two ideas have nothing in common except that each comes from its subject. Don't borrow from them.
+
+- **A choir's concert:** "Forty music stands in an empty hall. Each sung note lifts a sheet of paper, and the last chord
+  leaves them all in the air."
+- **A river-cleaning robot:** "One unbroken shot from the robot's height, drifting through green water and litter until
+  the water turns clear."
 
 ## Eight choices
 
-Compare each choice with every row in `films.md`. At least five must be new compared with each past film. A new shade
-of the same palette, or the same camera move from another side, isn't new.
+Compare each choice with every row in `films.md`. At least five must be new against each past film.
+
+- A choice is new if someone who had seen both films wouldn't connect them through it. A new shade of the same palette,
+  or the same camera move from another side, isn't new.
+- A choice with two parts, such as palette and light, is new only if both parts are.
+- If you're not sure, count it as not new.
 
 | Choice | Some directions |
 |---|---|
@@ -42,7 +52,7 @@ These are starting points, not presets. The subject should decide, so use someth
 ## Make it look shot
 
 - **Light for shape.** Start with one strong light, then add a fill, rim or reflection only where an object needs it.
-  Large soft sources look premium, and small hard ones look dramatic. Give shiny surfaces something to reflect.
+  Choose hard or soft, warm or cool, and bright or dark to suit the world. Give shiny surfaces something to reflect.
 - **Use real sizes and lenses.** Macro worlds need shallow focus, and large worlds need deep focus. Wide lenses feel
   close and energetic, and long lenses feel calm and graphic.
 - **Give materials small differences.** Bevel every hard edge. Vary roughness and add a thin coat, dust or grain only
@@ -50,11 +60,15 @@ These are starting points, not presets. The subject should decide, so use someth
 - **Give things weight.** Heavy objects start slowly and land hard. Use `bake_physics()` when objects need to collide
   convincingly.
 - **Give the camera a reason.** It reveals, follows, reacts or settles. A constant orbit usually means there is no idea.
-- **Leave room for titles.** Plan it in the composition, or use camera shift. Keep important things away from platform
-  buttons and captions.
-- **Change the pace.** Fast, fast, slow, then a hit. Cut on movement or on a beat, and put near silence before the
-  biggest hit.
-- **Show the best part early.** Use the subject's most recognisable screens and objects, not its login page.
+- **Leave room for titles.** Plan it in the composition, or use camera shift. In vertical videos, keep text out of
+  roughly the top 12% and bottom 20%, where apps put buttons and captions. Allow about 0.3 seconds a word, plus half a
+  second. Check accents, punctuation and line breaks in every language.
+- **Choose a pace for the story.** It can build, slow down, stay steady or break suddenly. Don't reuse the last film's
+  pace.
+- **Give people a reason to keep watching.** Open with a striking image, a question or something unexpected. If you show
+  a product, use the parts people recognise, not its login page.
+- **Check what the picture claims.** A visual idea can suggest a feature the product doesn't have. Show only confirmed
+  facts, and label made-up data.
 - **Keep the finish restrained.** Bloom and grain are off. Use them only when the light or material calls for them.
 
 ## Check the concept

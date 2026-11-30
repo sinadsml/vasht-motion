@@ -72,18 +72,21 @@ Each one grows out of the subject itself. Describe its world, the hero moment an
 ## Chosen concept
 
 ## How it differs from past films
-Compare it with films.md. At least five of the eight must be new.
+Compare it with every film in films.md. At least five of the eight must be new against each one. A choice with two
+parts, such as palette and light, is only new if both parts are.
 
-| | This film | Closest past film |
-|---|---|---|
-| World | | |
-| Palette and light | | |
-| Hero object | | |
-| Camera language | | |
-| Cuts and transitions | | |
-| Titles | | |
-| Music and sound | | |
-| Signature moment | | |
+| | This film | Closest past film | New? |
+|---|---|---|---|
+| World | | | |
+| Palette and light | | | |
+| Hero object | | | |
+| Camera language | | | |
+| Cuts and transitions | | | |
+| Titles | | | |
+| Music and sound | | | |
+| Signature moment | | | |
+
+New choices against each past film (film: number out of 8):
 
 ## Beats
 | Time | Shot | Picture | Title | Sound |

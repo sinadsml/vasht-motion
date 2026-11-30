@@ -26,7 +26,10 @@ from project import Film, find_blender, memory_headroom
 
 def fingerprint(film, shot, count):
     digest = hashlib.sha256(json.dumps([film.fps, film.width, film.height, count]).encode())
-    for path in (film.path("shots", shot + ".py"), film.path("lib", "film3d.py")):
+    # Any other Python file in shots/ is a helper that the shots may import.
+    helpers = [path for path in sorted(glob.glob(film.path("shots", "*.py")))
+               if os.path.splitext(os.path.basename(path))[0] not in film.start]
+    for path in (film.path("shots", shot + ".py"), film.path("lib", "film3d.py"), *helpers):
         with open(path, "rb") as source:
             digest.update(source.read().replace(b"\r\n", b"\n"))
     return digest.hexdigest()
