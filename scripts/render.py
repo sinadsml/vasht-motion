@@ -63,8 +63,8 @@ def blender(film, shot, *options):
     os.makedirs(film.path("logs"), exist_ok=True)
     log = film.path("logs", shot + ".log")
     with open(log, "w", encoding="utf-8") as target:
-        done = subprocess.run([find_blender(), "-b", "--python-exit-code", "1", "-P", film.path("shots", shot + ".py"),
-                               "--", *map(str, options)], stdin=subprocess.DEVNULL, stdout=target, stderr=subprocess.STDOUT)
+        done = subprocess.run([find_blender(), "-b", "--factory-startup", "--python-exit-code", "1", "-P",
+                               film.path("shots", shot + ".py"), "--", *map(str, options)], stdin=subprocess.DEVNULL, stdout=target, stderr=subprocess.STDOUT)
     if done.returncode == 0:
         return True
     with open(log, encoding="utf-8", errors="replace") as source:
