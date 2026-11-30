@@ -40,7 +40,7 @@ def find_blender():
     """The BLENDER variable first, then the newest standard install, then PATH."""
     chosen = os.environ.get("BLENDER")
     if chosen:
-        return chosen
+        return shutil.which(chosen) or sys.exit(f"BLENDER is set to {chosen}, but there is no program there.")
     installs = glob.glob(os.path.join(os.environ.get("PROGRAMFILES", r"C:\Program Files"),
                                       "Blender Foundation", "Blender *", "blender.exe"))
     installs += glob.glob("/Applications/Blender*.app/Contents/MacOS/Blender")
