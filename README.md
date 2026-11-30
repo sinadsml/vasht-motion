@@ -6,7 +6,7 @@ Describe a film in plain language. Claude designs it, builds it in Blender, adds
 checks the finished video. Use it for launch films, product and app videos, 3D reels, ads, title sequences and logo
 animations.
 
-![Four shots from the demo: balls falling around the word MOTION, a gold Persian word in 3D, a phone with an animated screen, and a 3D logo reveal](media/demo.gif)
+![Four shots from the demo: balls falling around the word MOTION, a gold Persian word in 3D, a phone with an animated screen, and a 3D logo reveal](media/demo.webp)
 
 Every shot, title and sound in this demo was made with this skill.
 [Watch it in full quality, with sound](https://github.com/sinadsml/vasht-motion/releases/latest).
